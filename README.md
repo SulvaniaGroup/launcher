@@ -10,6 +10,8 @@ Le launcher officiel de Sulvania pour Windows x64, développé en Rust.
 
 ## Première partie
 
+Pendant le téléchargement de Java 8 ou du client, la barre violette affiche le pourcentage, les Mo traités et la vitesse de téléchargement. Les fichiers déjà disponibles ne sont pas comptés dans la vitesse. Les composants déjà installés sont ignorés.
+
 Ouvre le launcher et clique sur **Jouer**. Depuis la version 0.0.2, le launcher installe automatiquement les composants manquants et démarre le jeu. Garde une connexion Internet pendant la première installation. En cas d’interruption, clique à nouveau sur **Jouer** pour reprendre.
 
 Le launcher détecte les versions compatibles de Java 8 x64 et installe si nécessaire un JRE Eclipse Temurin privé sous `%LOCALAPPDATA%\Sulvania\runtime`. Il ne change ni le PATH ni le Java par défaut de Windows.
