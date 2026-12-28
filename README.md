@@ -10,9 +10,13 @@ Le launcher officiel de Sulvania pour Windows x64, développé en Rust.
 
 ## Première partie
 
-Prévois une installation existante du client Sulvania et de Java 8 x64 (Temurin 8 ou JAVA8_HOME). Ces téléchargements contiennent uniquement le launcher.
+Ouvre le launcher et clique sur **Jouer**. Depuis la version 0.0.2, le launcher installe automatiquement les composants manquants et démarre le jeu. Garde une connexion Internet pendant la première installation. En cas d’interruption, clique à nouveau sur **Jouer** pour reprendre.
 
-Ouvre la roue dentée, indique le chemin complet du dossier **client** contenant `1.9.4.json`, `libraries`, `assets` et `versions`, puis enregistre. La version portable détecte aussi le client automatiquement si les dossiers `launcher` et `client` sont côte à côte. Clique sur **Jouer** et choisis ton profil dans le jeu.
+Le launcher détecte les versions compatibles de Java 8 x64 et installe si nécessaire un JRE Eclipse Temurin privé sous `%LOCALAPPDATA%\Sulvania\runtime`. Il ne change ni le PATH ni le Java par défaut de Windows.
+
+Le dossier de jeu automatique est `%LOCALAPPDATA%\Sulvania\client`. Les fichiers officiels proviennent des serveurs de distribution de Minecraft et des bibliothèques. Le paquet **Sulvania-Install.zip** contient le correctif d’installation de Sulvania. Le launcher le télécharge et le vérifie lui-même. Tu n’as pas à le décompresser.
+
+Si tu disposes déjà du client dans un autre dossier, indique son chemin dans les paramètres avant de jouer. Les dossiers **launcher** et **client** côte à côte sont détectés automatiquement. Pour revenir à l’installation automatique, vide le champ et enregistre. Utilise une licence Minecraft Java valide.
 
 ## Mises à jour
 
